@@ -1,0 +1,85 @@
+:root {
+  --verde: #1f8a4c;
+  --verde-oscuro: #14633a;
+  --fondo: #f2f7f4;
+  --texto: #1d2b24;
+  --borde: #d3e2d9;
+  --alerta: #b26a00;
+  --error: #b3261e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.contenedor {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+header { text-align: center; margin-bottom: 20px; }
+h1 { margin: 0; color: var(--verde-oscuro); font-size: 2rem; }
+.sub { margin: 4px 0 0; color: #4b5f55; }
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.tarjeta h2 { margin-top: 0; font-size: 1.1rem; color: var(--verde-oscuro); }
+.nota { font-size: 0.9rem; color: #4b5f55; }
+
+button {
+  background: var(--verde);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { background: var(--verde-oscuro); }
+
+.vista { margin: 12px 0; text-align: center; }
+.vista img, .vista canvas {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+}
+
+.resultado {
+  font-size: 1.15rem;
+  font-weight: 600;
+  padding: 10px 12px;
+  background: var(--fondo);
+  border-radius: 8px;
+}
+.resultado.incierto { color: var(--alerta); }
+.resultado.ok { color: var(--verde-oscuro); }
+.resultado.error { color: var(--error); }
+
+.barras { list-style: none; padding: 0; margin: 12px 0 0; }
+.barras li { margin-bottom: 8px; font-size: 0.95rem; }
+.barra-fondo { background: #e4eee8; border-radius: 6px; height: 10px; margin-top: 3px; }
+.barra-relleno { background: var(--verde); height: 10px; border-radius: 6px; }
+
+.tabla { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.9rem; }
+.tabla th, .tabla td { border: 1px solid var(--borde); padding: 6px 8px; text-align: left; }
+.tabla th { background: var(--verde); color: #fff; }
+.tabla td.si { color: var(--verde-oscuro); font-weight: 600; }
+.tabla td.no { color: var(--error); font-weight: 600; }
+.tabla td.inc { color: var(--alerta); font-weight: 600; }
+
+.resumen { font-weight: 600; margin-top: 12px; }
+
+footer { text-align: center; font-size: 0.85rem; color: #5b6e64; }
