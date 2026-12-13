@@ -1,5 +1,4 @@
-ECOSORT AI - PROYECTO PIAD-528 (version para Visual Studio Code)
-=================================================================
+ECOSORT AI - 
 
 CONTENIDO
 ---------
