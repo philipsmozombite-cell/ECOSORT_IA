@@ -56,15 +56,3 @@ TAREA 03
   - Redacta con tus palabras TinyML, Edge vs Fog y los roles de Arduino Nano 33 BLE Sense y Raspberry Pi,
     y dibuja el esquema. Si no usaste hardware, escribe que es una PROPUESTA, no que se ejecuto.
 
-
-3) ENTREGA
-----------
-- Informe_EcoSort.pdf: tus datos + por cada tarea 5 secciones (planteamiento, planificacion y recursos,
-  operaciones y ejecucion, resultados y evidencias, verificacion y conclusiones) con tus capturas.
-- README.txt (este archivo, ajustado): como ejecutar, dependencias y enlaces de Colab con permiso de lectura.
-- Importante: la guia pide Google Colab para los notebooks. Antes de entregar, sube cada notebook a Colab,
-  ejecutalo una vez y comparte el enlace (Compartir > Cualquier persona con el enlace > Lector).
-  En Colab los archivos se suben con files.upload(); en esta version local ya estan en carpetas.
-- Comprime todo como APELLIDO_NOMBRE_PIAD528.zip.
-- Declara los datos simulados, las fuentes y el apoyo de IA. Debes poder explicar lo que hiciste.
-- Usa fotos propias de residuos limpios. Verifica que todo se ejecute antes de entregar.
